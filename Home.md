@@ -64,8 +64,7 @@ Proficiência em Informática: Os usuários podem ter diferentes níveis de habi
 
 ### 2.2.1	Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
-![Use Cases](https://github.com/Parxivall/Engenharia/blob/f9d5f58668ba84456b26e328996a1cb415bfcb8e/Diagrama-De-Casos-De-Usos.png)
-> 
+
 @startuml
 
 !define HeaderStyle class
