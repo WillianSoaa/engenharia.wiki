@@ -64,6 +64,48 @@ Proficiência em Informática: Os usuários podem ter diferentes níveis de habi
 
 ### 2.2.1	Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
+![Screenshot_1](https://github.com/WillianSoaa/EngSoftl/assets/147007877/740fe5c0-5ed1-442d-b43b-003129eb8833)
+@startuml
+
+|Cliente|
+start
+:Planejamento das Compras;
+:Deslocamento até o Mercado;
+|Mercado|
+:Entrada no Mercado;
+:Obtenção de Carrinho de Compras;
+while (Navegação pelos Corredores) is (Itens a comprar) do (sim)
+    :Selecionar Item;
+    :Comparar Preços e Marcas;
+    :Adicionar Produto ao Carrinho;
+    :Listar Item no Aplicativo;
+    :Consultar Ofertas e Promoções;
+    if (Necessário fazer decisões de última hora?) then (sim)
+        :Pausar para Decisões;
+    endif
+endwhile
+:Conclusão das Compras;
+|Caixa|
+:Passagem pelo Caixa;
+:Escaneamento de Produtos;
+:Pagamento;
+:Embalagem dos Produtos;
+:Recebimento do Comprovante;
+|Mercado|
+:Saída do Mercado;
+end
+:Retorno para Casa;
+:Desembalagem e Armazenamento;
+:Utilização dos Produtos;
+|Cliente|
+stop
+
+@enduml
+
+
+
+
+
 ![part1](https://github.com/WillianSoaa/EngSoftl/assets/147007877/3707ce74-aeab-4c4c-bd5a-c000fb8c422a)
 @startuml
 title Modificar Pedido
