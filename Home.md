@@ -64,49 +64,75 @@ Proficiência em Informática: Os usuários podem ter diferentes níveis de habi
 
 ### 2.2.1	Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
-
+![part1](https://github.com/WillianSoaa/EngSoftl/assets/147007877/3707ce74-aeab-4c4c-bd5a-c000fb8c422a)
 @startuml
-
-!define HeaderStyle class
-!define ProcessStyle rectangle
-!define DecisionStyle diamond
-!define DataStyle database
-!define EndStyle rectangle
+title Modificar Pedido
 
 |Cliente|
 start
-:Planejamento das Compras;
-:Deslocamento até o Mercado;
-|Mercado|
-:Entrada no Mercado;
-:Obtenção de Carrinho de Compras;
-while (Navegação pelos Corredores) is (Itens a comprar) do (sim)
-    :Selecionar Item;
-    :Comparar Preços e Marcas;
-    :Adicionar Produto ao Carrinho;
-    :Listar Item no Aplicativo;
-    :Consultar Ofertas e Promoções;
-    if (Necessário fazer decisões de última hora?) then (sim)
-        :Pausar para Decisões;
-    endif
-endwhile
-:Conclusão das Compras;
-|Caixa|
-:Passagem pelo Caixa;
-:Escaneamento de Produtos;
-:Pagamento;
-:Embalagem dos Produtos;
-:Recebimento do Comprovante;
-|Mercado|
-:Saída do Mercado;
-end
-:Retorno para Casa;
-:Desembalagem e Armazenamento;
-:Utilização dos Produtos;
+:Visualizar Pedidos;
+:Selecionar Pedido;
+if (Pedido Selecionado?) then (sim)
+  :Modificar Detalhes do Pedido;
+  if (Modificações Concluídas?) then (sim)
+    :Confirmar Modificações;
+  else (não)
+    :Descartar Modificações;
+  endif
+else (não)
+  :Selecionar Novo Pedido;
+endif
 |Cliente|
 stop
-
 @enduml
+
+![part2](https://github.com/WillianSoaa/EngSoftl/assets/147007877/32fc793d-71a8-40b8-9be0-ae6546b9e48f)
+
+@startuml
+title Adicionar ao Carrinho
+
+|Cliente|
+start
+:Buscar Produto;
+if (Produto Encontrado?) then (sim)
+  :Adicionar ao Carrinho;
+  if (Outros Produtos Desejados?) then (sim)
+    repeat
+      :Buscar Outro Produto;
+      if (Produto Encontrado?) then (sim)
+        :Adicionar ao Carrinho;
+      endif
+    repeat while (Outros Produtos Desejados?)
+  endif
+endif
+|Cliente|
+stop
+@enduml
+
+![part3n](https://github.com/WillianSoaa/EngSoftl/assets/147007877/cf0c315c-09c4-4c27-982c-8909bed79243)
+@startuml
+title Buscar Produtos
+
+|Cliente|
+start
+:Iniciar Pesquisa;
+:Inserir Palavras-chave;
+if (Resultados Encontrados?) then (sim)
+  :Exibir Resultados;
+  if (Produto Desejado?) then (sim)
+    :Visualizar Detalhes do Produto;
+  else (não)
+    :Refinar Pesquisa;
+  endif
+else (não)
+  :Exibir Mensagem de Não Encontrado;
+endif
+|Cliente|
+stop
+@enduml
+
+
+
 
 
 ### 2.2.2	Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
