@@ -16,12 +16,12 @@ Processo de compras no mercado
 # 1. Introdução
 ## 1.1	Resumo do Projeto
 
-O projeto de código para o processo de compras em um mercado propõe a criação de um sistema eficiente e simplificado para aquisição de produtos. Inspirado nas funcionalidades de um Sistema Gerenciador de Agendamentos, o sistema de compras visa facilitar a experiência dos clientes, oferecendo uma interface amigável e acessível em diferentes dispositivos. Por meio de funcionalidades de pesquisa e visualização, os usuários podem encontrar facilmente os itens desejados, revisar suas escolhas e finalizar as compras de forma conveniente.
+O projeto de código para o processo de compras em um mercado propõe a criação de um sistema eficiente e simplificado para aquisição de produtos. Inspirado nas funcionalidades de um Processo de Compras em um Mercado, o sistema de compras visa facilitar a experiência dos clientes, oferecendo uma interface amigável e acessível em diferentes dispositivos. Por meio de funcionalidades de pesquisa e visualização, os usuários podem encontrar facilmente os itens desejados, revisar suas escolhas e finalizar as compras de forma conveniente.
 
  
 
 ## 1.2	Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-O desenvolvimento do Sistema Gerenciador de Agendamentos utilizará as seguintes tecnologias e ferramentas:
+O desenvolvimento do Processo de Compras em um Mercado utilizará as seguintes tecnologias e ferramentas:
 
 Linguagem de Programação: Node.js e TypeScript serão as linguagens principais para o desenvolvimento, proporcionando um código mais robusto e de fácil manutenção.
 Framework de Front-End: Vue.js será empregado para criar a interface do sistema, aproveitando sua capacidade de construir interfaces de usuário interativas.
@@ -53,7 +53,7 @@ R1.5 - Visualização e Busca de Produtos: Os usuários devem ser capazes de vis
 R1.6 - Detecção de Conflitos de Pedido: O sistema deve ajudar na detecção de conflitos potenciais, como atrasos na entrega, pedidos duplicados ou problemas de disponibilidade de produtos, facilitando a resolução proativa de problemas.
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-As características dos usuários esperados para o Sistema Gerenciador de Agendamentos variarão, incluindo:
+As características dos usuários esperados para o Sistema Processo de compras no mercado  variarão, incluindo:
 
 Cargo ou Função: Os usuários podem ser profissionais de diversos campos, como executivos, médicos, professores, estudantes, etc.
 Permissão de Acesso: A permissão de acesso pode variar, com alguns usuários tendo privilégios administrativos e outros apenas de visualização e edição de suas agendas.
